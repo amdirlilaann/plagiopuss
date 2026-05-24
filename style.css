@@ -1,0 +1,220 @@
+/* VARIABLES Y CONFIGURACIÓN BASE */
+:root { 
+    --matte-black: #1a1a1a; 
+    --industrial-gray: #f8f9fa; 
+}
+
+html { 
+    scroll-behavior: smooth; 
+}
+
+body { 
+    background: #fff; 
+    font-family: 'Inter', sans-serif; 
+    color: var(--matte-black); 
+}
+
+.font-main { 
+    font-family: 'Syncopate', sans-serif; 
+    letter-spacing: -0.05em; 
+}
+
+/* ANIMACIONES DE ENTRADA OPTIMIZADAS */
+.reveal { 
+    opacity: 0; 
+    transform: translateY(30px) scale(0.95); 
+    transition: all 1s cubic-bezier(0.16, 1, 0.3, 1); 
+}
+
+.reveal.visible { 
+    opacity: 1; 
+    transform: translateY(0) scale(1); 
+}
+
+/* PANTALLA DE CARGA (LOADER) */
+#preloader {
+    position: fixed; 
+    inset: 0; 
+    background: var(--matte-black);
+    display: flex; 
+    flex-direction: column; 
+    align-items: center; 
+    justify-content: center;
+    z-index: 10000; 
+    transition: opacity 0.8s ease;
+}
+
+.loaded #preloader { 
+    opacity: 0; 
+    pointer-events: none; 
+}
+
+/* LOGO HERO SECCIÓN INICIO */
+.hero-logo-container { 
+    max-width: 480px; 
+    margin: 0 auto; 
+    position: relative; 
+}
+
+.hero-logo-img {
+    width: 100%; 
+    height: auto; 
+    border-radius: 50%;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.2);
+    filter: grayscale(1); 
+    transition: 0.7s; 
+    border: 2px solid #000;
+}
+
+.hero-logo-img:hover { 
+    filter: grayscale(0); 
+    transform: rotate(3deg); 
+}
+
+/* GALERÍA RESPONSIVA DE COLORES REALES */
+.gallery-card-color { 
+    aspect-ratio: 4/3; 
+    overflow: hidden; 
+    background: #000; 
+    border: 1px solid #eee; 
+    position: relative;
+    width: 100%;
+}
+
+@media (min-width: 640px) {
+    .gallery-card-color { width: calc(50% - 12px); } /* 2 Columnas */
+}
+
+@media (min-width: 1024px) {
+    .gallery-card-color { width: calc(33.333% - 16px); } /* 3 Columnas */
+}
+
+.gallery-card-color img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    transition: all 0.9s cubic-bezier(0.4, 0, 0.2, 1); 
+}
+
+.gallery-card-color:hover img { 
+    transform: scale(1.15) rotate(2deg); 
+    filter: brightness(1.1); 
+}
+
+.gallery-card-color::after {
+    content: ""; 
+    position: absolute; 
+    top: 0; 
+    left: -100%; 
+    width: 50%; 
+    height: 100%;
+    background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+    transition: 0.5s;
+}
+
+.gallery-card-color:hover::after { 
+    left: 100%; 
+}
+
+/* BOTONES PERSONALIZADOS */
+.btn-cotama { 
+    background: var(--matte-black); 
+    color: #fff; 
+    padding: 14px 28px; 
+    font-weight: 700; 
+    text-transform: uppercase; 
+    font-size: 11px; 
+    letter-spacing: 2px; 
+    transition: 0.4s;
+    border: 1px solid var(--matte-black); 
+    display: inline-flex; 
+    align-items: center; 
+    gap: 10px;
+}
+
+.btn-cotama:hover { 
+    background: transparent; 
+    color: var(--matte-black); 
+    transform: translateX(5px); 
+}
+
+/* TARJETAS DE SERVICIO */
+.card-service {
+    border: 1px solid #e5e7eb; 
+    padding: 35px; 
+    transition: 0.5s;
+    background: #fff; 
+    height: 100%; 
+    position: relative; 
+    overflow: hidden;
+}
+
+.card-service:hover { 
+    border-color: #000; 
+    transform: translateY(-10px); 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.05); 
+}
+
+.card-service i { 
+    transition: 0.3s; 
+}
+
+.card-service:hover i { 
+    transform: scale(1.2); 
+    color: #000; 
+}
+
+/* BOTÓN FLOTANTE WHATSAPP */
+.wsp-container { 
+    position: fixed; 
+    bottom: 30px; 
+    right: 25px; 
+    z-index: 1000; 
+    display: flex; 
+    flex-direction: column; 
+    gap: 10px; 
+}
+
+.wsp-btn { 
+    background: #25d366; 
+    color: white; 
+    padding: 12px 20px; 
+    border-radius: 50px; 
+    display: flex; 
+    align-items: center; 
+    gap: 10px; 
+    font-size: 12px; 
+    font-weight: 700; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); 
+    transition: 0.3s; 
+}
+
+.wsp-btn:hover { 
+    transform: scale(1.05); 
+}
+
+/* ENLACE INSTAGRAM FOOTER */
+.instagram-large {
+    display: flex; 
+    align-items: center; 
+    gap: 12px; 
+    color: #1a1a1a;
+    padding: 10px 20px; 
+    border: 1px solid transparent; 
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+.instagram-large:hover {
+    color: #E1306C; 
+    border-color: #E1306C; 
+    background: rgba(225, 48, 108, 0.05);
+    transform: scale(1.1);
+}
+
+/* CONTENEDOR DE MAPA */
+.map-wrapper { 
+    height: 500px; 
+    width: 100%; 
+    filter: none; 
+}

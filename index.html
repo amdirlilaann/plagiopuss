@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cotama Garage | Ingeniería en Mantenimiento Automotriz Temuco</title>
+    
+    <!-- Librerías Externas -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Inter:wght=300;400;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Archivo de Estilos Personalizado -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loader Pantalla de Carga -->
+    <div id="preloader">
+        <img src="img/logoCotamaGarage.jpg" alt="COTAMA" class="h-20 w-20 rounded-full mb-4 animate-pulse">
+        <h2 class="text-white font-main text-[10px] tracking-[0.5em]">COTAMA GARAGE</h2>
+    </div>
+
+    <!-- WhatsApp Flotante -->
+    <div class="wsp-container">
+        <a href="https://wa.me/56942137861" target="_blank" class="wsp-btn"><i data-lucide="message-circle" size="18"></i> Patricio</a>
+        <a href="https://wa.me/56998320467" target="_blank" class="wsp-btn"><i data-lucide="message-circle" size="18"></i> Samuel</a>
+    </div>
+
+    <!-- Menú de Navegación -->
+    <header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-lg border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-4">
+                <img src="img/logoCotamaGarage.jpg" alt="Cotama" class="h-12 w-12 rounded-full border border-black">
+                <div class="hidden sm:block">
+                    <span class="block font-main text-sm leading-none">COTAMA</span>
+                    <span class="text-[7px] uppercase tracking-widest text-gray-500 font-bold">Mantenimiento Automotriz</span>
+                </div>
+            </div>
+            <nav class="hidden lg:flex gap-10 font-bold text-[10px] uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-gray-400">Inicio</a>
+                <a href="#nosotros" class="hover:text-gray-400">Nosotros</a>
+                <a href="#servicios" class="hover:text-gray-400">Servicios</a>
+                <a href="#galeria" class="hover:text-gray-400">Galería</a>
+                <a href="#contacto" class="hover:text-gray-400">Ubicación</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Sección Inicio / Hero -->
+        <section id="inicio" class="pt-48 pb-20 bg-white overflow-hidden">
+            <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-center">
+                <div class="reveal">
+                    <span class="inline-block bg-gray-100 px-3 py-1 text-[9px] font-bold tracking-widest uppercase mb-6 text-gray-600">Servicio Técnico Multimarca</span>
+                    <h1 class="text-5xl md:text-7xl font-main mb-8 leading-[0.95]">INGENIERÍA <br><span class="text-gray-300">AUTOMOTRIZ.</span></h1>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-10 max-w-lg border-l-2 border-black pl-6">
+                        Expertos en <strong>mantenimiento preventivo y correctivo</strong>. Aplicamos diagnósticos de alta precisión respaldados por una completa gama de tecnología de vanguardia y equipamiento técnico especializado.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#servicios" class="btn-cotama">Nuestros Servicios</a>
+                        <a href="#contacto" class="px-8 py-4 text-[10px] font-bold uppercase tracking-widest border border-gray-200 hover:bg-gray-50 transition">Ver Ubicación</a>
+                    </div>
+                </div>
+                <div class="hidden lg:flex justify-center items-center reveal">
+                    <div class="hero-logo-container">
+                        <div class="absolute -inset-6 border border-gray-100 rounded-full animate-spin-slow opacity-30"></div>
+                        <img src="img/logoCotamaGarage.jpg" alt="Cotama Garage" class="hero-logo-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Nosotros -->
+        <section id="nosotros" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-20">
+                <div class="reveal">
+                    <h2 class="font-main text-3xl mb-8">Nuestra <span class="text-gray-300">Historia</span></h2>
+                    <p class="text-gray-600 leading-relaxed mb-6">
+                        Fundado por ingenieros mecánicos apasionados, nuestro taller nació con la visión de entregar un servicio <strong>profesional, transparente y de calidad</strong>.
+                    </p>
+                    <div class="grid grid-cols-2 gap-8 mt-10">
+                        <div><h4 class="font-main text-xl">15 Años</h4><p class="text-[9px] uppercase font-bold text-gray-400">En el rubro</p></div>
+                        <div><h4 class="font-main text-xl">Ingeniería</h4><p class="text-[9px] uppercase font-bold text-gray-400">Base técnica</p></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white p-10 border border-gray-100 reveal shadow-sm">
+                    <h3 class="font-main text-xs mb-6 uppercase tracking-wider underline decoration-1 underline-offset-8">Especialidades</h3>
+                    <ul class="space-y-4 text-sm text-gray-600">
+                        <li class="flex items-center gap-3"><i data-lucide="check" size="16" class="text-green-500 shrink-0"></i> Mecánica y electricidad</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" size="16" class="text-green-500 shrink-0"></i> Equipamiento de motorhomes y casas rodantes</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" size="16" class="text-green-500 shrink-0"></i> Accesorios y equipamiento 4x4 y off road</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check" size="16" class="text-green-500 shrink-0"></i> Escáner multimarca y diagnósticos electrónicos</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Servicios -->
+        <section id="servicios" class="py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16 text-center reveal">
+                    <h2 class="font-main text-3xl mb-4">Servicios Técnicos</h2>
+                    <p class="text-gray-500 text-sm italic">Mantenimiento de alta precisión en Temuco.</p>
+                </div>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div class="card-service reveal"><i data-lucide="settings" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Mecánica General</h3><p class="text-xs text-gray-600 leading-relaxed">Motor, transmisiones, suspensión, dirección y sistema de frenos.</p></div>
+                    <div class="card-service reveal"><i data-lucide="zap" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Electricidad</h3><p class="text-xs text-gray-600 leading-relaxed">Diagnóstico electrónico, iluminación, alarmas y aire acondicionado.</p></div>
+                    <div class="card-service reveal"><i data-lucide="truck" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Outdoor & 4x4</h3><p class="text-xs text-gray-600 leading-relaxed">Instalaciones para casas rodantes, tiros de arrastre y accesorios off-road.</p></div>
+                    <div class="card-service reveal"><i data-lucide="activity" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Mantenciones</h3><p class="text-xs text-gray-600 leading-relaxed">Cambio de aceite y filtros preventivos por kilometraje.</p></div>
+                    <div class="card-service reveal"><i data-lucide="search" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Asesorías</h3><p class="text-xs text-gray-600 leading-relaxed">Revisión pre-compra de vehículos y consultoría técnica.</p></div>
+                    <div class="card-service reveal"><i data-lucide="hammer" class="mb-6 h-8 w-8 text-gray-400"></i><h3 class="font-main text-[10px] mb-4">Fabricación</h3><p class="text-xs text-gray-600 leading-relaxed">Trabajos en metal personalizados y soportes especiales.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Galería -->
+        <section id="galeria" class="py-24 bg-gray-50">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="mb-16 reveal">
+                    <h2 class="font-main text-3xl mb-2">Galería de <span class="text-gray-300">Trabajos</span></h2>
+                    <p class="text-[9px] uppercase tracking-[0.4em] text-gray-400 font-bold">Lo que hacemos en cotama garage</p>
+                </div>
+                
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="gallery-card-color reveal"><img src="img/foto1.jpeg" alt="T1"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 50ms;"><img src="img/foto2.jpeg" alt="T2"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 100ms;"><img src="img/foto3.jpeg" alt="T3"></div>
+                    <div class="gallery-card-color reveal"><img src="img/g1.jpg" alt="T4"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 50ms;"><img src="img/foto5.jpeg" alt="T5"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 100ms;"><img src="img/foto6.jpeg" alt="T6"></div>
+                    <div class="gallery-card-color reveal"><img src="img/foto7.jpeg" alt="T7"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 50ms;"><img src="img/foto8.jpeg" alt="T8"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 100ms;"><img src="img/foto9.jpeg" alt="T9"></div>
+                    <div class="gallery-card-color reveal" style="transition-delay: 150ms;"><img src="img/foto10.jpeg" alt="T10"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Contacto y Mapa -->
+        <section id="contacto" class="bg-black text-white">
+            <div class="grid lg:grid-cols-2">
+                <div class="p-12 lg:p-24 flex flex-col justify-center reveal">
+                    <h2 class="font-main text-4xl mb-12">Contacto.</h2>
+                    <div class="space-y-8">
+                        <div><p class="text-[9px] uppercase text-gray-500 mb-2">Dirección</p><p class="text-lg">Manuel Rodríguez 665, Temuco</p><p class="text-xs text-gray-400 italic">A pasos de Plaza Teodoro Schmidt</p></div>
+                        <div class="pt-8 border-t border-gray-800"><p class="text-[9px] uppercase text-gray-500 mb-4">Ingenieros a cargo</p><p class="text-sm">Patricio: +56 9 4213 7861<br>Samuel: +56 9 9832 0467</p></div>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d49785.32922575895!2d-72.61288086061482!3d-38.75032858208747!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9614d3861dba84ad%3A0x34de0a0015eea58b!2sLUX%20CLUB%20TEMUCO!5e0!3m2!1ses-419!2scl!4v1779584946645!5m2!1ses-419!2scl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de Página -->
+    <footer class="py-16 bg-white border-t border-gray-50">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center gap-10">
+            <div class="flex flex-col items-center gap-4">
+                <img src="img/logoCotamaGarage.jpg" class="h-16 w-16 rounded-full border border-black shadow-lg">
+                <span class="font-main text-[11px] tracking-widest uppercase">COTAMA GARAGE © 2026</span>
+            </div>
+
+            <a href="https://www.instagram.com/cotama_garage" target="_blank" class="instagram-large">
+                <i data-lucide="instagram" size="32"></i>
+                <div class="flex flex-col">
+                    <span class="text-xs font-black italic leading-none">SÍGUENOS EN INSTAGRAM</span>
+                    <span class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">@cotama_garage</span>
+                </div>
+            </a>
+             <p class="text-[9px] text-gray-400 uppercase tracking-[0.5em] font-bold">o en</p>
+            <a href="https://www.instagram.com/luxclubtemuco/" target="_blank" class="instagram-large">
+                <i data-lucide="instagram" size="32"></i>
+                <div class="flex flex-col">
+                    <span class="text-xs font-black italic leading-none">CUENTA SECUNDARIA INSTAGRAM</span>
+                    <span class="text-[10px] text-gray-400 font-bold uppercase tracking-widest">@luxclubtemuco</span>
+                </div>
+            </a>
+
+            <p class="text-[9px] text-gray-400 uppercase tracking-[0.5em] font-bold">Temuco, Chile</p>
+        </div>
+    </footer>
+
+    <!-- Archivo de Lógica Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
